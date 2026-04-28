@@ -1,0 +1,49 @@
+ body {
+        background-color: #F0825D;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        
+    }
+
+    .top-bar{
+        background-color: #b35739;
+        height: 50px;
+        width: 75%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 20px;
+        border-radius: 20px;
+        border: 2px solid brown;
+        font-family:cursive;
+        font-size: larger;
+        color: aliceblue;
+    }
+
+    #canvas{
+       
+      border: 2px solid brown;
+      border-radius: 1000px;
+      margin-top: 50px;
+
+      width: 1080px;
+      height: 650px;
+
+      background-color: #b35739;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(90, 15, 15, 0.479);
+
+    }
+   
+    .bot-bar{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 40px;
+        font-family:cursive;
+        font-size: larger;
+        color: aliceblue;
+    }
